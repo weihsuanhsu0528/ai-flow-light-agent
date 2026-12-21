@@ -10,8 +10,10 @@
 
 const AGENT_APP_CONFIG = {
   RSS_URLS: [
-    'https://www.google.com/alerts/feeds/02000065992587433420/15269605236109164189',
-  ],
+      // 請填入你的 RSS 訂閱網址，或改由指令碼屬性讀取
+      // e.g. 若使用預設佔位網址，提醒先替換
+      'https://www.google.com/alerts/feeds/<YOUR_USER_ID>/<YOUR_FEED_ID>',
+    ],
   SHEET_NAME: 'queriedUrls',
   MAX_SENT_URLS: 200,
   MAX_ITEMS_PER_RUN: 10,        // 單日最多處理 10 篇新文章，超過的留待隔天
